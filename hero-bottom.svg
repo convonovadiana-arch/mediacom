@@ -1,0 +1,12 @@
+<svg width="1076" height="633" viewBox="0 0 1076 633" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M365 260C365 299.765 332.765 332 293 332C253.235 332 221 299.765 221 260C221 220.235 253.235 188 293 188C332.765 188 365 220.235 365 260Z" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#252525"/>
+<path d="M143 575C153 425 208 350 298 350C378 350 428 410 443 510" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#252525"/>
+<path d="M885 260C885 299.765 852.765 332 813 332C773.235 332 741 299.765 741 260C741 220.235 773.235 188 813 188C852.765 188 885 220.235 885 260Z" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#252525"/>
+<path d="M663 510C678 410 728 350 808 350C898 350 953 425 963 575" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#252525"/>
+<path d="M550.5 297C577.838 297 600 313.715 600 334.333V427.667C600 448.285 577.838 465 550.5 465C523.162 465 501 448.285 501 427.667V334.333C501 313.715 523.162 297 550.5 297Z" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#9E2A2B"/>
+<path d="M463 430C463 535 643 535 643 430M553 535V625M488 625H618" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#9E2A2B"/>
+<path d="M404.898 399.777C408.805 333.549 462.5 270 536.5 270C625.5 270 682.352 296.459 708.625 390.289" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#252525"/>
+<path d="M622 188C622 227.765 589.765 260 550 260C510.235 260 478 227.765 478 188C478 148.235 510.235 116 550 116C589.765 116 622 148.235 622 188Z" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#252525"/>
+<path d="M251.9 8H35.1C17.0333 8 8.00001 18 8.00001 38V83C8.00001 103 17.0333 113 35.1 113H152.533L197.7 153V113H251.9C269.967 113 279 103 279 83V38C279 18 269.967 8 251.9 8Z" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#9E2A2B"/>
+<path d="M798 8H1038C1058 8 1068 18 1068 38V83C1068 103 1058 113 1038 113H978L928 153V113H798C778 113 768 103 768 83V38C768 18 778 8 798 8Z" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke="#9E2A2B"/>
+</svg>
